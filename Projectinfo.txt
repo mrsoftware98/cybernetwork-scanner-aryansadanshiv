@@ -1,0 +1,47 @@
+# Network Scanning Algorithm By Aryan Sadanshiv (ironman:)
+
+## 📌 Definition
+
+A Network Scanning Algorithm is used to detect active devices and open ports within a network by sending ping requests and checking port connectivity.
+
+---
+
+## ⚙️ Working
+ 
+1. Generate IP addresses in a network range
+2. Send ping requests to each IP
+3. Detect active devices
+4. Scan common ports (21, 22, 80, 443)
+5. Display device information and open ports
+
+---
+
+## 🧠 Time Complexity
+
+```text
+O(N × P)
+```
+
+Where:
+
+* **N** = Number of IP addresses
+* **P** = Number of ports scanned
+
+---
+
+## 💡 Technologies Used
+
+* Python
+* Socket Programming
+* Ping Requests
+* Tkinter GUI
+* Multithreading
+
+---
+
+## 🚀 Applications
+
+* Network Monitoring
+* Cybersecurity Testing
+* Device Discovery
+* Port Analysis
